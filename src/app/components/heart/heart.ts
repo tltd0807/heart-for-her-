@@ -6,6 +6,4 @@ import { Component } from '@angular/core';
   templateUrl: './heart.html',
   styleUrl: './heart.scss',
 })
-export class Heart {
-
-}
+export class Heart {}
