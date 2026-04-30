@@ -10,7 +10,7 @@ import { Heart } from './components/heart/heart';
   styleUrl: './app.scss',
 })
 export class App {
-  protected readonly title = signal('heart-for-her');
+  protected readonly title = signal('Yêu em');
   showHeart = signal<boolean>(false);
 
   btnClick() {
