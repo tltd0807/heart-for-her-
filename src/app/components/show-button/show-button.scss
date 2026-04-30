@@ -1,6 +1,6 @@
 button {
-  background-color: rgb(71, 71, 247);
-  color: rgb(241, 213, 218);
+  background-color: rgb(241, 213, 218);
+  color: rgb(105, 105, 238);
   font-weight: bold;
   outline: none;
   border: none;
@@ -12,7 +12,7 @@ button {
     cursor: pointer;
   }
   &:active {
-    background-color: rgba(0, 0, 255, 0.733);
-    color: rgba(255, 192, 203, 0.726);
+    background-color: rgb(252, 200, 210);
+    color: rgb(105, 105, 252);
   }
 }
